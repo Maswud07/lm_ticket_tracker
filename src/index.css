@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+}
+
+@layer base {
+  :root {
+    --brand-primary: rgb(7, 155, 102);
+    --brand-primary-hover: rgb(5, 128, 84);
+    --brand-primary-light: rgba(7, 155, 102, 0.08);
+    --brand-primary-border: rgba(7, 155, 102, 0.25);
+  }
+}
+
+.bg-brand {
+  background-color: rgb(7, 155, 102);
+}
+
+.bg-brand-hover:hover {
+  background-color: rgb(5, 128, 84);
+}
+
+.bg-brand-light {
+  background-color: rgba(7, 155, 102, 0.08);
+}
+
+.text-brand {
+  color: rgb(7, 155, 102);
+}
+
+.border-brand {
+  border-color: rgba(7, 155, 102, 0.25);
+}
+
+.border-brand-active {
+  border-color: rgb(7, 155, 102);
+}
+
+.focus-ring-brand:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(7, 155, 102, 0.25);
+}
+
+.hero {
+  background: 
+    radial-gradient(
+      ellipse 90% 70% at 55% 100%,
+      rgba(142, 215, 115, 0.5) 0%,
+      rgba(172, 230, 185, 0.35) 35%,
+      rgba(228, 249, 236, 0.2) 65%,
+      #ffffff 100%
+    ),
+    radial-gradient(
+      circle at 20% 20%,
+      #ffffff 0%,
+      rgba(245, 252, 248, 0.8) 100%
+    );
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+/* Smooth custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(7, 155, 102);
+}

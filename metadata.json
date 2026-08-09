@@ -1,0 +1,6 @@
+{
+  "name": "LM Ticket Tracker",
+  "description": "Rooya LM Ticket Tracker connected to Google Apps Script backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
